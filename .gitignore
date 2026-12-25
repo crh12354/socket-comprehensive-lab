@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+
+# 演示与截图工具产生的运行产物
+tools/demo_data/
